@@ -1,0 +1,16 @@
+.box{
+    margin: 300px auto;
+    width: 360px;
+    box-shadow:0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding:30px;
+    text-align: center;
+}
+button{
+    background-color:rgb(0, 119, 255);
+    padding: 30px;
+    height: 20px;
+    width: 350px;
+    color:white;
+    
+
+}
