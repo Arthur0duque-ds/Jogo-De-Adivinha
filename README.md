@@ -4,6 +4,14 @@ Um jogo interativo desenvolvido com HTML, CSS e JavaScript, no qual o usuário p
 
 O projeto foi desenvolvido para praticar lógica de programação e integração entre tecnologias utilizadas no desenvolvimento web.
 
+## Demonstração
+
+<div align="center">
+  <img src="demo.png" alt="Demonstracao do Jogo de Adivinhação" width="700">
+</div>
+
+**Experimente o jogo:** [Jogar agora](https://arthur0duque-ds.github.io/Jogo-De-Adivinha/)
+
 ## Funcionalidades
 
 - Geração de um número aleatório entre 1 e 100.
